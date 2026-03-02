@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coming Soon</title>
+    <meta name="description" content="Something new is on the way." />
+    <meta property="og:title" content="Coming Soon" />
+    <meta property="og:description" content="Something new is on the way." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://mrkaluzny.com" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>" />
+
+  </head>
+  <body class="bg-cream text-warm-dark min-h-screen flex flex-col items-center justify-center relative overflow-hidden">
+    <!-- Paper grain texture -->
+    <svg class="fixed inset-0 w-full h-full opacity-[0.04] pointer-events-none" aria-hidden="true">
+      <filter id="grain">
+        <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch" />
+        <feColorMatrix type="saturate" values="0" />
+      </filter>
+      <rect width="100%" height="100%" filter="url(#grain)" />
+    </svg>
+
+    <main class="flex flex-col items-center justify-center flex-1 px-6 w-full max-w-xl">
+      <div id="svg-container" class="relative text-accent w-full" style="aspect-ratio: 311/49;">
+      </div>
+
+      <p id="tagline" class="mt-8 text-4xl italic font-display text-warm-gray fade-up-delay">
+        Something new is on the way
+      </p>
+    </main>
+
+    <footer class="w-full px-6 py-8 flex items-center justify-center text-sm text-warm-gray fade-up-delay max-w-2xl mx-auto">
+      <a href="https://mrkaluzny.com" class="hover:text-warm-dark transition-colors">
+        mrkaluzny.com
+      </a>
+    </footer>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
